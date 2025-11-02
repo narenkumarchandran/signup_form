@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="content">
+        <header>Hello, Fill your Details</header>
+        <div class="form-container">
+            <form>
+                <label for="name">Name :</label>
+                    <input type="text" id="name"  required placeholder="Enter your Name">
+                <br/>
+                <label for="email">Email :</label>
+                    <input type="email" id="email"  required placeholder="Enter your Email">
+                <br/>
+                <label for="phno">Phone Number :</label>
+                    <input type="text" id="phno" required placeholder="Enter your Phone number " minlength="10" maxlength="10" title="mininum of 10 characters required">
+                <br/>
+                <label for="age">Age :</label>
+                    <input type="number" id="age" required placeholder="Enter your age" max="100" ><br/>
+                <button onclick="handleinput()">Submit</button>
+            </form>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

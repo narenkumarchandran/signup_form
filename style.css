@@ -1,0 +1,64 @@
+/* Reset default styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+margin: 0;
+padding: 0;
+ background-image:url(back.jpg);
+ object-fit: cover;
+}
+header{
+    text-align: center;
+    padding: 30px;
+    margin-top: 30px;
+    font-size: 30px;
+    color: antiquewhite;
+    font-family: "Playwrite AU QLD", cursive;
+}
+.form-container {
+    width: 400px;
+    margin: 5% auto;
+    padding: 30px 40px;
+    border-radius: 10px;
+    font-weight: bold;
+    color: white;
+    background-color: #528cca;
+   box-shadow: 0 4px 8px rgba(0, 0, 0, 2);
+}
+
+.form-container input {
+    width: 100%;
+    margin-bottom: 20px;
+    padding: 12px 15px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+}
+
+.form-container input:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+.form-container button {
+    width: 100%;
+    padding: 12px;
+    background-color: #0461c4;
+    color: white;
+    font-size: 16px;
+    border: none;
+    font-weight: 900;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.form-container button:hover {
+    background-color: #030397;
+}
